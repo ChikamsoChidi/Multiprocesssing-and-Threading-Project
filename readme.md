@@ -16,9 +16,9 @@ This project provides a complete pipeline to scrape, download, and resize cat im
 
 ## Project Structure
 
-* `scraper.py`: Handles the automated browser navigation, link collection, and sequential image downloading.
-* `sequential_resizer.py`: Iterates through the downloaded images one by one, resizes them, and logs the total execution time.
-* `multiprocess_resizer.py`: Uses parallel processing to speed up the image resizing workflow and logs its total execution time.
+* `image_scraper.py`: Handles the automated browser navigation, link collection, and sequential image downloading.
+* `resizer.py`: Iterates through the downloaded images one by one, resizes them, and logs the total execution time.
+* `resizer_multiprocessed.py`: Uses parallel processing to speed up the image resizing workflow and logs its total execution time.
 
 ---
 
@@ -53,7 +53,7 @@ playwright install chromium
 Run the scraper script to collect and save 700 cat images into a folder named `downloaded_cats`.
 
 ```bash
-python scraper.py
+python image_scraper.py
 
 ```
 
@@ -64,7 +64,7 @@ python scraper.py
 To resize the images sequentially and save them to `Resized images`, run:
 
 ```bash
-python sequential_resizer.py
+python resizer.py
 
 ```
 
@@ -72,10 +72,10 @@ python sequential_resizer.py
 
 #### Option B: Multiprocessed Parallel Processing
 
-To utilize your system's CPU cores to resize the images in parallel and save them to `Resized images (threaded)`, run:
+To utilize your system's CPU cores to resize the images in parallel and save them to `Resized images (Multiprocessed)`, run:
 
 ```bash
-python multiprocess_resizer.py
+python resizer_multiprocessed.py
 
 ```
 

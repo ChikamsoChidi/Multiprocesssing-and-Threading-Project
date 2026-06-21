@@ -1,4 +1,3 @@
-import threading 
 import time 
 from PIL import Image
 from pathlib import Path
@@ -11,7 +10,7 @@ image_dir = "downloaded_cats"
 folder = Path(image_dir)
 
 # Folder for new images
-resized_folder = Path("Resized images (threaded)")
+resized_folder = Path("Resized images (Multiprocessed)")
 resized_folder.mkdir(exist_ok=True)
 
 def resizer(image_name):
